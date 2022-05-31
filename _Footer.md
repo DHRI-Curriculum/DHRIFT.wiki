@@ -1,0 +1,1 @@
+DHRIFT is Digital Humanities Research Institute project generously supported by the National Endowment for the Humanities and the Graduate Center Digital Initiatives. 
