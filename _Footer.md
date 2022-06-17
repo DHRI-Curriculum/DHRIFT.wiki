@@ -1,1 +1,1 @@
-DHRIFT is Digital Humanities Research Institute project. 
+DHRIFT is a Digital Humanities Research Institute project. 
